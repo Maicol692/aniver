@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para mi ñellen ♥</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="intro" class="pantalla activa">
+    <h1 id="frase">Hola mi ñellen</h1>
+    <p class="pista">toca la pantalla ♥</p>
+  </section>
+
+  <section id="baile" class="pantalla">
+    <div class="fuego f1"></div><div class="fuego f2"></div>
+    <div class="fuego f3"></div><div class="fuego f4"></div>
+    <div class="fuego base"></div>
+    <div id="flotantes"></div>
+    <h2 id="titulo">feliz aniversario ♥</h2>
+    <div id="gatoIzq" class="amigo"></div>
+    <div id="gato"></div>
+    <div id="gatoDer" class="amigo"></div>
+  </section>
+
+  <section id="regalo" class="pantalla">
+    <p id="contador"></p>
+    <div id="caja">
+      <button id="piezas" aria-label="Romper el regalo"></button>
+      <button id="liston" aria-label="Abrir el listón">
+        <svg viewBox="0 0 200 130">
+          <path d="M95 55 L55 125 L75 115 L88 128 L108 60Z M105 55 L145 125 L125 115 L112 128 L92 60Z" fill="#e0a100"/>
+          <path d="M100 55 C60 0 5 5 15 45 C22 80 70 70 100 55 C130 70 178 80 185 45 C195 5 140 0 100 55Z" fill="#ffc62b" stroke="#c98a00" stroke-width="4"/>
+          <circle cx="100" cy="55" r="17" fill="#ffd95e" stroke="#c98a00" stroke-width="4"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <section id="final" class="pantalla">
+    <button id="jugar" class="boton">¿Cuánto recuerdas? ★</button>
+    <div class="carta">
+      <p>Feliz aniversario, son los dos años mas increíble de mi vida y siempre atesorare cada minuto que pase a tu lado, ya solo nos falta un año para vernos, y cuando te vea lo primero que hare será abrazarte tan fuerte que pueda escuchar tu corazon latir, sentir tu calor junto al mio, porque al fin ya no tendre que soñar con ese momento, con ese deseo porque se me hizo realidad, feliz dos añotes mi niña petiota, te amo muchisismo ♥</p>
+    </div>
+  </section>
+
+  <div id="juego" class="capa">
+    <div class="tarjeta">
+      <button class="cerrar" id="salir" aria-label="Cerrar">X</button>
+      <h2 id="pregunta"></h2>
+      <div id="opciones"></div>
+      <p id="aviso"></p>
+    </div>
+  </div>
+
+  <div id="modal" class="capa">
+    <div class="tarjeta">
+      <button id="cerrar" class="cerrar" aria-label="Cerrar">X</button>
+      <p id="texto"></p>
+      <div id="media"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
